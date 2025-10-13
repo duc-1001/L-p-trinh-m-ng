@@ -1,0 +1,60 @@
+package cijo3amb;
+
+import java.io.Serializable;
+
+public class Student implements Serializable {
+    private static final long serialVersionUID = 20171107;
+    private String id, code, name, email;
+
+    public Student(String id, String code, String name, String email) {
+        this.id = id;
+        this.code = code;
+        this.name = name;
+        this.email = email;
+    }
+
+    public Student(String code){
+        this.code = code;
+    }
+
+    public String getCode() {
+        return code;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public String getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public static long getSerialversionuid() {
+        return serialVersionUID;
+    }
+
+    public void setCode(String code) {
+        this.code = code;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public void setId(String id) {
+        this.id = id;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    @Override
+    public String toString() {
+        return "Student [id=" + id + ", code=" + code + ", name=" + name + ", email=" + email + "]";
+    }
+}
